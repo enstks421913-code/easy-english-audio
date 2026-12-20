@@ -527,5 +527,530 @@ window.EEA_UNITS = [
   "hook": "Two, or three and more?",
   "quiz": "The house is hidden ______ the trees.",
   "audio": "audio/unit-25.mp3"
+ },
+ {
+  "n": "26",
+  "title": "FUN vs FUNNY",
+  "terms": [
+   [
+    "fun",
+    "/fʌn/"
+   ],
+   [
+    "funny",
+    "/ˈfʌni/"
+   ]
+  ],
+  "main": [
+   "FUN = enjoyable, a good time (The party was fun).",
+   "FUNNY = makes you laugh — or strange/weird (a funny joke)."
+  ],
+  "hook": "Enjoyable, or laugh-out-loud?",
+  "quiz": "We had ______ at the beach today!",
+  "audio": "audio/unit-26.mp3"
+ },
+ {
+  "n": "27",
+  "title": "LAY vs LIE",
+  "terms": [
+   [
+    "lay",
+    "/leɪ/"
+   ],
+   [
+    "lie",
+    "/laɪ/"
+   ]
+  ],
+  "main": [
+   "LAY = put something down — needs an object (lay the book on the table).",
+   "LIE = rest yourself on a surface — no object (lie on the bed)."
+  ],
+  "hook": "Put it down, or rest yourself?",
+  "quiz": "Don't ______ your phone on the wet grass.",
+  "audio": "audio/unit-27.mp3"
+ },
+ {
+  "n": "28",
+  "title": "RISE vs RAISE",
+  "terms": [
+   [
+    "rise",
+    "/raɪz/"
+   ],
+   [
+    "raise",
+    "/reɪz/"
+   ]
+  ],
+  "main": [
+   "RISE = go up by itself — no object (the sun rises, prices rise).",
+   "RAISE = lift something up — needs an object (raise your hand)."
+  ],
+  "hook": "Goes up by itself, or lifted by you?",
+  "quiz": "If you have a question, ______ your hand.",
+  "audio": "audio/unit-28.mp3"
+ },
+ {
+  "n": "29",
+  "title": "COMPLIMENT vs COMPLEMENT",
+  "terms": [
+   [
+    "compliment",
+    "/ˈkɑːmplɪmənt/"
+   ],
+   [
+    "complement",
+    "/ˈkɑːmplɪment/"
+   ]
+  ],
+  "main": [
+   "COMPLIMENT = a nice thing you say to praise someone (give a compliment).",
+   "COMPLEMENT = something that goes well with, or completes, another thing."
+  ],
+  "hook": "A nice word, or a perfect match?",
+  "quiz": "The sauce perfectly ______ the fish.",
+  "audio": "audio/unit-29.mp3"
+ },
+ {
+  "n": "30",
+  "title": "PRINCIPAL vs PRINCIPLE",
+  "terms": [
+   [
+    "principal",
+    "/ˈprɪnsəpəl/"
+   ],
+   [
+    "principle",
+    "/ˈprɪnsəpəl/"
+   ]
+  ],
+  "main": [
+   "PRINCIPAL = the head of a school; or main (the principal reason).",
+   "PRINCIPLE = a rule or belief you live by (a matter of principle)."
+  ],
+  "hook": "The head of school, or a rule of life?",
+  "quiz": "Honesty is a ______ she never breaks.",
+  "audio": "audio/unit-30.mp3"
+ },
+ {
+  "n": "31",
+  "title": "STATIONARY vs STATIONERY",
+  "terms": [
+   [
+    "stationary",
+    "/ˈsteɪʃəneri/"
+   ],
+   [
+    "stationery",
+    "/ˈsteɪʃəneri/"
+   ]
+  ],
+  "main": [
+   "STATIONARY = not moving, standing still (stay stationary).",
+   "STATIONERY = paper, pens, envelopes and other office supplies."
+  ],
+  "hook": "Standing still, or paper and pens?",
+  "quiz": "Please order more pens and ______ for the office.",
+  "audio": "audio/unit-31.mp3"
+ },
+ {
+  "n": "32",
+  "title": "ACCEPT vs EXCEPT",
+  "terms": [
+   [
+    "accept",
+    "/əkˈsept/"
+   ],
+   [
+    "except",
+    "/ɪkˈsept/"
+   ]
+  ],
+  "main": [
+   "ACCEPT = say yes to, or receive (accept a gift, accept an apology).",
+   "EXCEPT = not including, leaving out (everyone except me)."
+  ],
+  "hook": "Say yes, or leave one out?",
+  "quiz": "The store is open every day ______ Sunday.",
+  "audio": "audio/unit-32.mp3"
+ },
+ {
+  "n": "33",
+  "title": "YOUR vs YOU'RE",
+  "terms": [
+   [
+    "your",
+    "/jɔːr/"
+   ],
+   [
+    "you're",
+    "/jɔːr/"
+   ]
+  ],
+  "main": [
+   "YOUR = belonging to you (your book).",
+   "YOU'RE = you are — the short form."
+  ],
+  "hook": "Whose is it? Or who are you?",
+  "quiz": "______ welcome to stay for dinner.",
+  "audio": "audio/unit-33.mp3"
+ },
+ {
+  "n": "34",
+  "title": "WHOSE vs WHO'S",
+  "terms": [
+   [
+    "whose",
+    "/huːz/"
+   ],
+   [
+    "who's",
+    "/huːz/"
+   ]
+  ],
+  "main": [
+   "WHOSE = belonging to who (Whose jacket is this?).",
+   "WHO'S = who is / who has — the short form."
+  ],
+  "hook": "Whose bag? Or who is coming?",
+  "quiz": "______ phone is ringing?",
+  "audio": "audio/unit-34.mp3"
+ },
+ {
+  "n": "35",
+  "title": "THAN vs THEN",
+  "terms": [
+   [
+    "than",
+    "/ðæn/"
+   ],
+   [
+    "then",
+    "/ðen/"
+   ]
+  ],
+  "main": [
+   "THAN = comparison (taller than, cheaper than).",
+   "THEN = next in time, or at that time (and then, back then)."
+  ],
+  "hook": "Compare, or next in time?",
+  "quiz": "Finish your homework, ______ you can play.",
+  "audio": "audio/unit-35.mp3"
+ },
+ {
+  "n": "36",
+  "title": "QUIET vs QUITE",
+  "terms": [
+   [
+    "quiet",
+    "/ˈkwaɪət/"
+   ],
+   [
+    "quite",
+    "/kwaɪt/"
+   ]
+  ],
+  "main": [
+   "QUIET = no noise, calm — two sounds (qui-et).",
+   "QUITE = very / fairly — one sound (kwait)."
+  ],
+  "hook": "No noise, or very?",
+  "quiz": "This restaurant is ______; we can talk easily.",
+  "audio": "audio/unit-36.mp3"
+ },
+ {
+  "n": "37",
+  "title": "DESERT vs DESSERT",
+  "terms": [
+   [
+    "desert",
+    "/ˈdezərt/"
+   ],
+   [
+    "dessert",
+    "/dɪˈzɜːrt/"
+   ]
+  ],
+  "main": [
+   "DESERT (one S) = a dry, sandy place (the Sahara Desert).",
+   "DESSERT (two S's) = the sweet dish after a meal."
+  ],
+  "hook": "One S or two?",
+  "quiz": "I'd like chocolate cake for ______.",
+  "audio": "audio/unit-37.mp3"
+ },
+ {
+  "n": "38",
+  "title": "MUST vs HAVE TO",
+  "terms": [
+   [
+    "must",
+    "/mʌst/"
+   ],
+   [
+    "have to",
+    "/ˈhæv tuː/"
+   ]
+  ],
+  "main": [
+   "MUST = my own strong feeling or rule (You must try this!).",
+   "HAVE TO = an outside rule or necessity (I have to wear a uniform)."
+  ],
+  "hook": "My own rule, or an outside rule?",
+  "quiz": "You ______ smoke here — it's a hospital!",
+  "audio": "audio/unit-38.mp3"
+ },
+ {
+  "n": "39",
+  "title": "WAIT vs EXPECT",
+  "terms": [
+   [
+    "wait",
+    "/weɪt/"
+   ],
+   [
+    "expect",
+    "/ɪkˈspekt/"
+   ]
+  ],
+  "main": [
+   "WAIT = stay in one place until something happens (wait for the bus).",
+   "EXPECT = think something will happen (I expect it to rain)."
+  ],
+  "hook": "Stay in place, or think it will happen?",
+  "quiz": "We ______ the weather to be hot this weekend.",
+  "audio": "audio/unit-39.mp3"
+ },
+ {
+  "n": "40",
+  "title": "REMIND vs REMEMBER",
+  "terms": [
+   [
+    "remind",
+    "/rɪˈmaɪnd/"
+   ],
+   [
+    "remember",
+    "/rɪˈmembər/"
+   ]
+  ],
+  "main": [
+   "REMEMBER = have a memory — it happens inside you (I remember your name).",
+   "REMIND = make someone else remember (remind me to call Mom)."
+  ],
+  "hook": "In your head, or in someone else's?",
+  "quiz": "______ me to buy milk on my way home.",
+  "audio": "audio/unit-40.mp3"
+ },
+ {
+  "n": "41",
+  "title": "EMIGRATE vs IMMIGRATE",
+  "terms": [
+   [
+    "emigrate",
+    "/ˈemɪɡreɪt/"
+   ],
+   [
+    "immigrate",
+    "/ˈɪmɪɡreɪt/"
+   ]
+  ],
+  "main": [
+   "EMIGRATE = leave your country to live elsewhere (emigrate from).",
+   "IMMIGRATE = come into a new country to live (immigrate to)."
+  ],
+  "hook": "Leaving, or arriving?",
+  "quiz": "They left Italy and ______ to Australia.",
+  "audio": "audio/unit-41.mp3"
+ },
+ {
+  "n": "42",
+  "title": "CONTINUOUS vs CONTINUAL",
+  "terms": [
+   [
+    "continuous",
+    "/kənˈtɪnjuəs/"
+   ],
+   [
+    "continual",
+    "/kənˈtɪnjuəl/"
+   ]
+  ],
+  "main": [
+   "CONTINUOUS = never stops, with no breaks (continuous rain all day).",
+   "CONTINUAL = repeats again and again, with breaks (continual interruptions)."
+  ],
+  "hook": "Never stops, or keeps coming back?",
+  "quiz": "The office suffers from ______ interruptions.",
+  "audio": "audio/unit-42.mp3"
+ },
+ {
+  "n": "43",
+  "title": "HISTORIC vs HISTORICAL",
+  "terms": [
+   [
+    "historic",
+    "/hɪˈstɔːrɪk/"
+   ],
+   [
+    "historical",
+    "/hɪˈstɔːrɪkəl/"
+   ]
+  ],
+  "main": [
+   "HISTORIC = important in history, a turning point (a historic moment).",
+   "HISTORICAL = connected with the past, about history (historical documents)."
+  ],
+  "hook": "Important in history, or just from the past?",
+  "quiz": "The library keeps ______ records from the 1800s.",
+  "audio": "audio/unit-43.mp3"
+ },
+ {
+  "n": "44",
+  "title": "ECONOMIC vs ECONOMICAL",
+  "terms": [
+   [
+    "economic",
+    "/ˌiːkəˈnɑːmɪk/"
+   ],
+   [
+    "economical",
+    "/ˌiːkəˈnɑːmɪkəl/"
+   ]
+  ],
+  "main": [
+   "ECONOMIC = about the economy (economic growth, economic policy).",
+   "ECONOMICAL = saving money, cheap to run (an economical car)."
+  ],
+  "hook": "The whole economy, or saving money?",
+  "quiz": "A hybrid car is more ______ than a truck.",
+  "audio": "audio/unit-44.mp3"
+ },
+ {
+  "n": "45",
+  "title": "ALL READY vs ALREADY",
+  "terms": [
+   [
+    "all ready",
+    "/ɔːl ˈredi/"
+   ],
+   [
+    "already",
+    "/ɔːlˈredi/"
+   ]
+  ],
+  "main": [
+   "ALL READY = everyone / everything is prepared (We are all ready to go).",
+   "ALREADY = before now, sooner than expected (I've already eaten)."
+  ],
+  "hook": "Everyone prepared, or before now?",
+  "quiz": "I've ______ seen this movie twice.",
+  "audio": "audio/unit-45.mp3"
+ },
+ {
+  "n": "46",
+  "title": "EVERY DAY vs EVERYDAY",
+  "terms": [
+   [
+    "every day",
+    "/ˈevri deɪ/"
+   ],
+   [
+    "everyday",
+    "/ˈevrideɪ/"
+   ]
+  ],
+  "main": [
+   "EVERY DAY (two words) = each day — a time phrase (I run every day).",
+   "EVERYDAY (one word, adjective) = ordinary, usual (everyday clothes)."
+  ],
+  "hook": "Each day, or ordinary?",
+  "quiz": "This is a useful ______ phrase for daily life.",
+  "audio": "audio/unit-46.mp3"
+ },
+ {
+  "n": "47",
+  "title": "A WHILE vs AWHILE",
+  "terms": [
+   [
+    "a while",
+    "/ə waɪl/"
+   ],
+   [
+    "awhile",
+    "/əˈwaɪl/"
+   ]
+  ],
+  "main": [
+   "A WHILE (two words) = a period of time — a noun (for a while, after a while).",
+   "AWHILE (one word) = for a short time — an adverb (stay awhile)."
+  ],
+  "hook": "A period of time — one word or two?",
+  "quiz": "Let's rest for ______ before we walk again.",
+  "audio": "audio/unit-47.mp3"
+ },
+ {
+  "n": "48",
+  "title": "IF vs WHETHER",
+  "terms": [
+   [
+    "if",
+    "/ɪf/"
+   ],
+   [
+    "whether",
+    "/ˈweðər/"
+   ]
+  ],
+  "main": [
+   "WHETHER = yes or no? — two choices (whether or not, whether to go).",
+   "IF = a condition (if it rains), or yes/no in speech (I don't know if he's coming)."
+  ],
+  "hook": "A condition, or a yes/no choice?",
+  "quiz": "We haven't decided ______ to stay or go.",
+  "audio": "audio/unit-48.mp3"
+ },
+ {
+  "n": "49",
+  "title": "I vs ME",
+  "terms": [
+   [
+    "I",
+    "/aɪ/"
+   ],
+   [
+    "me",
+    "/miː/"
+   ]
+  ],
+  "main": [
+   "I = subject — the one doing the action (I called him).",
+   "ME = object — the one receiving it (He called me)."
+  ],
+  "hook": "Test it without the other person!",
+  "quiz": "My sister and ______ are going to the concert.",
+  "audio": "audio/unit-49.mp3"
+ },
+ {
+  "n": "50",
+  "title": "HARD vs HARDLY",
+  "terms": [
+   [
+    "hard",
+    "/hɑːrd/"
+   ],
+   [
+    "hardly",
+    "/ˈhɑːrdli/"
+   ]
+  ],
+  "main": [
+   "HARD = with a lot of effort; solid (work hard, a hard bed).",
+   "HARDLY = almost not at all (I hardly slept = I almost didn't sleep)."
+  ],
+  "hook": "Lots of effort, or almost none?",
+  "quiz": "I could ______ hear him — the music was too loud.",
+  "audio": "audio/unit-50.mp3"
  }
 ];
