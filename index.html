@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2238">
+<title>Easy English ABC · Audio Companion</title>
+<style>
+  :root{
+    --navy:#0f2238; --navy2:#17324d; --cream:#fbf7ee; --paper:#fffdf7;
+    --gold:#e9b93c; --gold2:#f6d476; --ink:#12223a; --muted:#5d6b7e;
+    --red:#d6453a; --mint:#9fe3c8; --line:#e6dcc6;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--navy);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif}
+  body{min-height:100vh;min-height:100dvh;
+    background:
+      radial-gradient(1200px 600px at 110% -10%, #24486c 0%, rgba(36,72,108,0) 60%),
+      radial-gradient(900px 500px at -20% 110%, #1a3b5c 0%, rgba(26,59,92,0) 60%),
+      var(--navy);
+    padding:18px 16px calc(28px + env(safe-area-inset-bottom));}
+  .wrap{max-width:480px;margin:0 auto}
+  .brand{display:flex;align-items:center;justify-content:center;gap:8px;margin:6px 0 14px}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);
+    color:#f4ecdc;border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;
+    font-size:13px;font-weight:700;letter-spacing:.2px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
+  .card{background:var(--paper);border-radius:22px;padding:22px 20px 18px;
+    box-shadow:0 24px 60px rgba(0,0,0,.35), 0 2px 0 rgba(255,255,255,.6) inset;position:relative;overflow:hidden}
+  .card:before{content:"";position:absolute;inset:0 0 auto 0;height:7px;
+    background:linear-gradient(90deg,var(--gold),var(--gold2))}
+  .unitline{display:flex;align-items:center;justify-content:space-between;margin-top:4px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red)}
+  .num{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:1px}
+  h1{font-size:30px;line-height:1.08;margin:8px 0 4px;letter-spacing:-.6px;font-weight:900;color:var(--ink)}
+  .hook{font-size:16px;color:var(--red);font-weight:700;margin:2px 0 14px;font-style:italic}
+  .terms{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+  .term{background:#f3ead4;border:1px solid #e5d4a8;border-radius:12px;padding:8px 12px;min-width:0}
+  .term b{display:block;font-size:17px;font-weight:900;color:var(--ink);letter-spacing:.2px}
+  .term span{font-size:15px;color:#7a5a12;font-weight:700;font-variant-numeric:tabular-nums}
+  .mainpoint{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 16px}
+  .mp-label{font-size:11px;font-weight:900;letter-spacing:1.4px;color:#9a6b05;margin-bottom:6px}
+  .mp-line{font-size:15px;line-height:1.45;color:#243449;margin:3px 0;font-weight:600}
+  .mp-line b{color:var(--ink);font-weight:900}
+  .player{background:var(--navy);border-radius:18px;padding:16px;color:#fff;margin-top:4px}
+  .prow{display:flex;align-items:center;gap:14px}
+  .play{flex:0 0 auto;width:64px;height:64px;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b2a3f;
+    display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.35);
+    transition:transform .08s ease}
+  .play:active{transform:scale(.96)}
+  .play svg{width:28px;height:28px;display:block}
+  .pinfo{flex:1;min-width:0}
+  .ptitle{font-size:14px;font-weight:800;letter-spacing:.3px;color:#fff}
+  .psub{font-size:12px;color:#a9bccd;margin-top:3px}
+  .bar{margin-top:14px;height:8px;border-radius:99px;background:rgba(255,255,255,.16);position:relative;cursor:pointer}
+  .bar > i{position:absolute;left:0;top:0;bottom:0;width:0%;border-radius:99px;background:var(--gold)}
+  .bar > b{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;
+    background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4);left:0%}
+  .ptime{display:flex;justify-content:space-between;font-size:12px;color:#a9bccd;margin-top:8px;
+    font-variant-numeric:tabular-nums}
+  .pctrl{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px}
+  .btn{background:rgba(255,255,255,.1);color:#f3f7fa;border:1px solid rgba(255,255,255,.16);
+    border-radius:10px;padding:8px 12px;font-size:13px;font-weight:800;cursor:pointer}
+  .btn:disabled{opacity:.35;cursor:default}
+  .speed{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.16);
+    border-radius:10px;padding:8px 10px;font-size:13px;font-weight:800;cursor:pointer;min-width:64px}
+  .hint{font-size:12px;color:#a9bccd;text-align:center;margin-top:10px;min-height:16px}
+  .nav{display:flex;gap:10px;margin-top:14px}
+  .nav a{flex:1;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+    color:#f4ecdc;text-decoration:none;border-radius:14px;padding:13px 10px;font-weight:800;font-size:14px}
+  .nav a.disabled{opacity:.3;pointer-events:none}
+  .all{margin-top:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden}
+  .all summary{cursor:pointer;list-style:none;padding:14px 16px;color:#f4ecdc;font-weight:800;font-size:14px;
+    display:flex;justify-content:space-between;align-items:center}
+  .all summary::-webkit-details-marker{display:none}
+  .all summary:after{content:"▾";color:var(--gold);font-size:14px}
+  .all[open] summary:after{content:"▴"}
+  .ulist{display:grid;grid-template-columns:1fr;gap:2px;padding:0 8px 10px}
+  .ulist a{display:flex;gap:10px;align-items:center;padding:10px 10px;border-radius:10px;
+    color:#e9eef3;text-decoration:none;font-size:14px;font-weight:700}
+  .ulist a.active{background:rgba(233,185,60,.18);color:#fff}
+  .ulist a .un{color:var(--gold);font-weight:900;font-size:12px;min-width:22px}
+  .ulist a .gt{margin-left:auto;color:#8ca1b6;font-size:12px;font-weight:600}
+  .foot{text-align:center;color:#8fa4b8;font-size:12px;margin-top:16px;line-height:1.6}
+  .foot b{color:#d8e2ec}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <span class="pill"><span class="dot"></span>Easy English ABC · Audio Companion</span>
+  </div>
+
+  <div class="card" id="unitCard">
+    <div class="unitline">
+      <span class="kicker" id="kicker">Unit 01</span>
+      <span class="num" id="numOut">01 / 25</span>
+    </div>
+    <h1 id="title">—</h1>
+    <div class="hook" id="hook"></div>
+    <div class="terms" id="terms"></div>
+    <div class="mainpoint">
+      <div class="mp-label">MAIN POINT</div>
+      <div id="main"></div>
+    </div>
+
+    <div class="player">
+      <div class="prow">
+        <button class="play" id="playBtn" aria-label="Play audio">
+          <svg id="icoPlay" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.1-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+          <svg id="icoPause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="pinfo">
+          <div class="ptitle" id="pTitle">Native-speaker audio</div>
+          <div class="psub">2 words + 2 example sentences · American English</div>
+        </div>
+        <button class="speed" id="speedBtn" aria-label="Playback speed">1×</button>
+      </div>
+      <div class="bar" id="bar" role="slider" aria-label="Seek"><i id="fill"></i><b id="knob"></b></div>
+      <div class="ptime"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+      <div class="pctrl">
+        <button class="btn" id="replayBtn">↻ Replay</button>
+        <button class="btn" id="quizBtn">Quick quiz ↓</button>
+      </div>
+      <div class="hint" id="hint">Tap ▶ to hear this unit.</div>
+    </div>
+    <audio id="audio" preload="auto" playsinline></audio>
+  </div>
+
+  <div class="nav">
+    <a id="prevA" href="#">← Previous</a>
+    <a id="nextA" href="#">Next →</a>
+  </div>
+
+  <details class="all" id="allBox">
+    <summary>All 25 units</summary>
+    <div class="ulist" id="ulist"></div>
+  </details>
+
+  <div class="foot">Scan the QR code in your ebook to jump to any unit.<br><b>@easy.english.abc</b> · Easy English ABC</div>
+</div>
+
+<script src="units.js"></script>
+<script>
+(function(){
+  var U = window.EEA_UNITS || [];
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('playBtn');
+  var icoPlay = document.getElementById('icoPlay'), icoPause = document.getElementById('icoPause');
+  var bar = document.getElementById('bar'), fill = document.getElementById('fill'), knob = document.getElementById('knob');
+  var tCur = document.getElementById('tCur'), tDur = document.getElementById('tDur');
+  var hint = document.getElementById('hint');
+  var speedBtn = document.getElementById('speedBtn');
+  var speeds = [1, 0.85, 0.7]; var si = 0;
+
+  function qUnit(){
+    var m = /[?&]u=(\d{1,2})/.exec(location.search);
+    var n = m ? parseInt(m[1], 10) : 1;
+    if (isNaN(n) || n < 1) n = 1; if (n > U.length) n = U.length;
+    return n;
+  }
+  function fmt(t){ if(!isFinite(t)) return '0:00'; var s=Math.floor(t); return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2); }
+  var current = 1;
+
+  function render(n, autoplay){
+    var u = U[n-1]; if(!u) return;
+    current = n;
+    document.getElementById('kicker').textContent = 'Unit ' + u.n;
+    document.getElementById('numOut').textContent = u.n + ' / ' + String(U.length).padStart(2,'0');
+    document.getElementById('title').textContent = u.title;
+    document.getElementById('hook').textContent = u.hook;
+    var t = document.getElementById('terms'); t.innerHTML = '';
+    u.terms.forEach(function(x){
+      var d = document.createElement('div'); d.className = 'term';
+      var b = document.createElement('b'); b.textContent = x[0];
+      var s = document.createElement('span'); s.textContent = x[1];
+      d.appendChild(b); d.appendChild(s); t.appendChild(d);
+    });
+    var m = document.getElementById('main'); m.innerHTML = '';
+    u.main.forEach(function(line){
+      var d = document.createElement('div'); d.className = 'mp-line'; d.textContent = line; m.appendChild(d);
+    });
+    document.getElementById('pTitle').textContent = 'Listen · ' + u.title;
+    audio.pause();
+    audio.currentTime = 0;
+    audio.src = u.audio;
+    audio.playbackRate = speeds[si];
+    audio.load();
+    setProgress(0, 0);
+    setPlaying(false);
+    document.title = 'Unit ' + u.n + ' · ' + u.title + ' — Easy English ABC';
+    document.getElementById('prevA').className = (n <= 1 ? 'disabled' : '');
+    document.getElementById('nextA').className = (n >= U.length ? 'disabled' : '');
+    document.getElementById('prevA').href = '?u=' + String(n-1).padStart(2,'0');
+    document.getElementById('nextA').href = '?u=' + String(n+1).padStart(2,'0');
+    document.querySelectorAll('#ulist a').forEach(function(a){ a.className = (a.dataset.n === u.n ? 'active' : ''); });
+    try { history.replaceState(null, '', '?u=' + u.n); } catch(e){}
+    hint.textContent = 'Tap ▶ to hear this unit.';
+    if (autoplay) { tryPlay(); }
+  }
+  function tryPlay(){
+    var p = audio.play();
+    if (p && p.catch) p.catch(function(){ hint.textContent = 'Tap the big ▶ button to play.'; setPlaying(false); });
+  }
+  function setPlaying(on){
+    icoPlay.style.display = on ? 'none' : 'block';
+    icoPause.style.display = on ? 'block' : 'none';
+    playBtn.setAttribute('aria-label', on ? 'Pause audio' : 'Play audio');
+    if (on) hint.textContent = 'Playing… tap again to pause.';
+  }
+  function setProgress(cur, dur){
+    var p = dur > 0 ? Math.min(100, cur / dur * 100) : 0;
+    fill.style.width = p + '%'; knob.style.left = p + '%';
+    tCur.textContent = fmt(cur); tDur.textContent = fmt(dur);
+  }
+  playBtn.addEventListener('click', function(){
+    if (audio.paused) { tryPlay(); } else { audio.pause(); }
+  });
+  audio.addEventListener('play', function(){ setPlaying(true); });
+  audio.addEventListener('pause', function(){ if(!audio.ended) setPlaying(false); });
+  audio.addEventListener('ended', function(){ setPlaying(false); hint.textContent = 'Done! Replay or go to the next unit.'; setProgress(audio.duration, audio.duration); });
+  audio.addEventListener('loadedmetadata', function(){ setProgress(0, audio.duration); });
+  audio.addEventListener('timeupdate', function(){ setProgress(audio.currentTime, audio.duration || 0); });
+  audio.addEventListener('error', function(){ hint.textContent = 'Audio could not load. Check your connection and tap ▶.'; });
+  document.getElementById('replayBtn').addEventListener('click', function(){ audio.currentTime = 0; tryPlay(); });
+  document.getElementById('quizBtn').addEventListener('click', function(){
+    var u = U[current-1]; if (!u) return;
+    hint.textContent = 'Quiz: ' + u.quiz;
+  });
+  speedBtn.addEventListener('click', function(){
+    si = (si + 1) % speeds.length; audio.playbackRate = speeds[si];
+    speedBtn.textContent = (speeds[si] === 1 ? '1' : String(speeds[si])) + '×';
+  });
+  function seekAt(clientX){
+    var r = bar.getBoundingClientRect();
+    var x = Math.max(0, Math.min(r.width, clientX - r.left));
+    if (audio.duration) { audio.currentTime = x / r.width * audio.duration; setProgress(audio.currentTime, audio.duration); }
+  }
+  bar.addEventListener('click', function(e){ seekAt(e.clientX); });
+  bar.addEventListener('touchstart', function(e){ if (e.touches[0]) seekAt(e.touches[0].clientX); }, {passive:true});
+
+  var list = document.getElementById('ulist');
+  U.forEach(function(u){
+    var a = document.createElement('a'); a.href = '?u=' + u.n; a.dataset.n = u.n;
+    a.innerHTML = '<span class="un">' + u.n + '</span><span>' + u.title + '</span><span class="gt">Listen ›</span>';
+    a.addEventListener('click', function(ev){ ev.preventDefault(); render(parseInt(u.n, 10), true); window.scrollTo({top:0, behavior:'smooth'}); });
+    list.appendChild(a);
+  });
+
+  render(qUnit(), true);
+})();
+</script>
+</body>
+</html>
